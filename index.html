@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -231,6 +232,49 @@ footer{position:relative;z-index:1;margin-top:3.5rem;border-top:2px solid var(--
 .countdown-mini { background: rgba(200, 70, 10, 0.08); border: 1.5px solid rgba(200, 70, 10, 0.2); color: var(--accent); padding: 5px 12px; border-radius: 12px; font-size: 0.8rem; font-weight: 700; display: flex; align-items: center; white-space: nowrap; }
 .countdown-mini span { font-family: monospace; font-size: 0.95rem; background: var(--accent); color: white; padding: 2px 5px; border-radius: 4px; margin: 0 2px; }
 @media(max-width: 800px){ .countdown-mini { font-size: 0.7rem; padding: 4px 8px; } .countdown-mini span { font-size: 0.8rem; padding: 1px 3px; } }
+/* ════════════════════════════════════════
+   أنماط التحليل المتقدم والتحليل الجماعي
+   ════════════════════════════════════════ */
+.advanced-analysis-wrap{background:var(--surface);border:1.5px solid var(--border);border-radius:16px;padding:1.5rem 1.8rem;margin:1.5rem 0;box-shadow:0 4px 16px var(--shadow);text-align:right}
+.advanced-analysis-wrap h3{font-size:1.1rem;font-weight:700;margin-bottom:1rem;color:var(--ink);display:flex;align-items:center;gap:7px;border-bottom:2px solid var(--border);padding-bottom:0.6rem}
+.analysis-cards-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0.9rem;margin:1rem 0}
+.analysis-mini-card{border-radius:12px;padding:1rem;text-align:center;border:1.5px solid;box-shadow:0 2px 8px var(--shadow)}
+.analysis-mini-card .amc-icon{font-size:1.8rem;margin-bottom:0.4rem}
+.analysis-mini-card .amc-val{font-size:1.4rem;font-weight:800;line-height:1.2}
+.analysis-mini-card .amc-lbl{font-size:0.8rem;color:var(--muted);font-weight:600}
+.strength-tag{display:inline-flex;align-items:center;gap:4px;background:rgba(26,107,60,0.1);color:var(--success);border:1px solid rgba(26,107,60,0.2);border-radius:6px;padding:3px 10px;font-size:0.82rem;font-weight:700;margin:3px}
+.improve-tag{display:inline-flex;align-items:center;gap:4px;background:rgba(200,70,10,0.08);color:var(--accent);border:1px solid rgba(200,70,10,0.2);border-radius:6px;padding:3px 10px;font-size:0.82rem;font-weight:700;margin:3px}
+.recommendation-box{background:linear-gradient(135deg,rgba(26,74,138,0.06),rgba(26,74,138,0.02));border:1.5px solid rgba(26,74,138,0.15);border-radius:12px;padding:1rem 1.3rem;margin-top:1rem;font-size:0.93rem;line-height:1.85;color:var(--ink2)}
+.recommendation-box strong{color:var(--accent3)}
+.group-dashboard{background:var(--surface);border:1.5px solid var(--border);border-radius:16px;padding:1.3rem 1.7rem;margin-bottom:1.5rem;box-shadow:0 4px 16px var(--shadow)}
+.group-dashboard h3{font-size:1.05rem;font-weight:700;margin-bottom:1rem;color:var(--ink);border-bottom:2px solid var(--border);padding-bottom:0.6rem}
+.group-stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:0.8rem;margin:1rem 0}
+.group-stat-card{background:var(--bg2);border:1.5px solid var(--border);border-radius:10px;padding:0.9rem;text-align:center}
+.group-stat-card .gs-val{font-size:1.6rem;font-weight:800;display:block}
+.group-stat-card .gs-lbl{font-size:0.78rem;color:var(--muted);font-weight:600}
+.level-badge-pill{display:inline-flex;align-items:center;gap:4px;border-radius:8px;padding:3px 10px;font-size:0.8rem;font-weight:700}
+.pill-advanced{background:rgba(26,107,60,0.12);color:var(--success)}
+.pill-medium{background:rgba(184,134,11,0.12);color:var(--gold)}
+.pill-needs{background:rgba(200,70,10,0.1);color:var(--accent)}
+.badge-advsim{background:linear-gradient(135deg,rgba(26,74,138,0.12),rgba(0,120,100,0.1));color:#0a5078;border:1px solid rgba(10,80,120,0.25)}
+.excel-export-btn{background:linear-gradient(135deg,#1a6b3c,#14543a);color:white;border:none;border-radius:8px;padding:8px 16px;font-size:0.88rem;font-weight:700;font-family:inherit;cursor:pointer;transition:all 0.2s;display:inline-flex;align-items:center;gap:6px}
+.excel-export-btn:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(26,107,60,0.3)}
+
+.hw{color:#1a4a8a;font-weight:700;text-decoration:underline dotted #1a4a8a;cursor:pointer;border-radius:3px;padding:0 2px}
+.hw:hover{background:rgba(26,74,138,0.1)}
+.hw::after{content:' 🔗';font-size:0.68em;opacity:0.55}
+#hpop{position:fixed;inset:0;background:rgba(0,0,0,0.75);z-index:9999;display:none;align-items:center;justify-content:center;padding:1rem}
+#hpop.on{display:flex}
+#hbox{background:#fff;border-radius:16px;padding:1.8rem;max-width:560px;width:100%;max-height:85vh;overflow-y:auto;position:relative;box-shadow:0 20px 60px rgba(0,0,0,0.4);direction:rtl;font-family:'IBM Plex Sans Arabic',sans-serif}
+#hclose{position:absolute;top:1rem;left:1rem;background:#c8200a;color:white;border:none;border-radius:7px;padding:6px 14px;cursor:pointer;font-size:0.85rem;font-weight:700}
+#htitle{font-size:1.2rem;font-weight:700;color:#1a1208;margin-bottom:0.3rem}
+#hsub{font-size:0.8rem;color:#1a4a8a;font-weight:600;margin-bottom:1rem;padding-bottom:0.8rem;border-bottom:2px solid #e2d9c8}
+#hbody{font-size:0.95rem;line-height:1.9;color:#3d3322}
+#hbody p{margin-bottom:0.8rem}
+#hbody ul{padding-right:1.3rem;margin-bottom:0.8rem}
+#hbody li{margin-bottom:0.3rem}
+.fbox{background:rgba(26,74,138,0.07);border:1.5px solid rgba(26,74,138,0.18);border-radius:10px;padding:0.8rem 1.1rem;margin:0.7rem 0;font-size:0.88rem}
+.fbox strong{color:#1a4a8a}
 </style>
 </head>
 <body>
@@ -298,6 +342,8 @@ footer{position:relative;z-index:1;margin-top:3.5rem;border-top:2px solid var(--
     <div class="level-card" onclick="startQuiz('sim1')" style="border-color:rgba(124,45,158,0.3)"><div class="level-badge badge-sim1">🧪 محاكاة PIRLS — أ</div><h3>نموذج محاكاة أول (أدبي - معلوماتي)</h3><p>قطعة أدبية وقطعة معلوماتية مع 10 أسئلة تغطي المستويات الأربعة. تحاكي شكل الاختبار الدولي الفعلي.</p><div class="level-meta"><span>❓ 10 أسئلة</span><span>⏱ 30 دقيقة</span></div></div>
     <div class="level-card" onclick="startQuiz('sim2')" style="border-color:rgba(10,80,120,0.3)"><div class="level-badge badge-sim2">🔬 محاكاة PIRLS — ب</div><h3>نموذج محاكاة ثاني (أدبي - معلوماتي)</h3><p>قطعة أدبية وقطعة معلوماتية مع 10 أسئلة تغطي المستويات الأربعة كاملةً.</p><div class="level-meta"><span>❓ 10 أسئلة</span><span>⏱ 30 دقيقة</span></div></div>
     <div class="level-card" onclick="startQuiz('iea')" style="border-color:rgba(139,0,0,0.3);background:linear-gradient(180deg,var(--surface),rgba(200,70,10,0.02))"><div class="level-badge badge-iea">⚡ محاكاة PIRLS الرسمية</div><h3>المحاكاة المتقدمة لاختبار PIRLS</h3><p>قطعتان رسميتان: "لغز السنّ العملاق" معلوماتية + "فطيرة العدو" أدبية، مع 30 سؤالاً شاملاً مطابقاً للملف الرسمي.</p><div class="level-meta"><span>❓ 30 سؤالاً</span><span>⏱ 60 دقيقة</span><span>🏆 الأصعب</span></div></div>
+    <!-- ══ بطاقة جديدة: محاكي بيرلز المتقدم ══ -->
+    <div class="level-card" onclick="startQuiz('advancedSim')" style="border-color:rgba(10,80,120,0.35);background:linear-gradient(180deg,var(--surface),rgba(10,80,120,0.03))"><div class="level-badge badge-advsim">🎓 محاكي بيرلز المتقدم</div><h3>اختبار شامل بجميع المهام القرائية الأربع</h3><p>قصة "رحلة إلى الجبال" معلوماتية + "مغامرة سالم في الغابة" أدبية، مع 16 سؤالاً متنوعاً يغطي جميع مستويات الفهم القرائي PIRLS بعمق.</p><div class="level-meta"><span>❓ 16 سؤالاً</span><span>⏱ 35 دقيقة</span><span>🔬 تحليل متقدم</span></div></div>
   </div>
   <div class="divider"></div>
   <div class="section-title">🏆 لوحة شرف أبطال بيرلز</div>
@@ -346,6 +392,8 @@ footer{position:relative;z-index:1;margin-top:3.5rem;border-top:2px solid var(--
       <div class="level-card" onclick="startQuiz('sim1')" style="border-color:rgba(124,45,158,0.3)"><div class="level-badge badge-sim1">🧪 محاكاة PIRLS — أ</div><h3>نموذج محاكاة أول (أدبي - معلوماتي)</h3><p>قطعة أدبية وقطعة معلوماتية مع 10 أسئلة تغطي المستويات الأربعة.</p><div class="level-meta"><span>❓ 10 أسئلة</span><span>⏱ 30 دقيقة</span></div></div>
       <div class="level-card" onclick="startQuiz('sim2')" style="border-color:rgba(10,80,120,0.3)"><div class="level-badge badge-sim2">🔬 محاكاة PIRLS — ب</div><h3>نموذج محاكاة ثاني (أدبي - معلوماتي)</h3><p>قطعة أدبية وقطعة معلوماتية مع 10 أسئلة تغطي المستويات الأربعة.</p><div class="level-meta"><span>❓ 10 أسئلة</span><span>⏱ 30 دقيقة</span></div></div>
       <div class="level-card" onclick="startQuiz('iea')" style="border-color:rgba(139,0,0,0.3);background:linear-gradient(180deg,var(--surface),rgba(200,70,10,0.02))"><div class="level-badge badge-iea">⚡ محاكاة PIRLS الرسمية</div><h3>المحاكاة المتقدمة لاختبار PIRLS</h3><p>30 سؤالاً مطابقاً للملف الرسمي — أسئلة مفتوحة واختيار متعدد.</p><div class="level-meta"><span>❓ 30 سؤالاً</span><span>⏱ 60 دقيقة</span><span>🏆 الأصعب</span></div></div>
+      <!-- ══ بطاقة جديدة: محاكي بيرلز المتقدم ══ -->
+      <div class="level-card" onclick="startQuiz('advancedSim')" style="border-color:rgba(10,80,120,0.35);background:linear-gradient(180deg,var(--surface),rgba(10,80,120,0.03))"><div class="level-badge badge-advsim">🎓 محاكي بيرلز المتقدم</div><h3>اختبار شامل بجميع المهام القرائية الأربع</h3><p>قصة "رحلة إلى الجبال" معلوماتية + "مغامرة سالم في الغابة" أدبية، مع 16 سؤالاً متنوعاً يغطي جميع مستويات الفهم القرائي PIRLS بعمق.</p><div class="level-meta"><span>❓ 16 سؤالاً</span><span>⏱ 35 دقيقة</span><span>🔬 تحليل متقدم</span></div></div>
     </div>
   </div>
   <div id="quiz-active" style="display:none">
@@ -412,6 +460,8 @@ footer{position:relative;z-index:1;margin-top:3.5rem;border-top:2px solid var(--
       <div id="r-detail-grid"></div>
       <div id="r-open-stat"></div>
       <div class="skills-analysis"><h3>تحليل أداء المهارات</h3><div id="skills-bars"></div></div>
+      <!-- ══ التحليل المتقدم للطالب ══ -->
+      <div id="advanced-student-analysis"></div>
       <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:1rem">
         <button class="btn-primary" onclick="resetQuiz()">🔄 اختبار جديد</button>
         <button class="btn-secondary" onclick="switchTab(document.querySelector('.nav-tab:nth-child(2)'),'lessons')">📚 مراجعة الدروس</button>
@@ -471,7 +521,7 @@ footer{position:relative;z-index:1;margin-top:3.5rem;border-top:2px solid var(--
     <div class="admin-toolbar">
       <input type="text" id="adminSearch" placeholder="🔍 بحث باسم الطالب..." oninput="refreshAdminList()">
       <button class="admin-export" style="background:var(--accent);color:white" onclick="generateAIPlan()">✨ خطة الخبير العلاجية</button>
-      <button class="admin-export" onclick="exportStudentData()">📥 تصدير CSV</button>
+      <button class="excel-export-btn" onclick="exportToExcel()">📊 تصدير Excel</button>
       <button class="admin-delete" onclick="clearAllData()">🗑 مسح الكل</button>
       <button class="admin-close" onclick="closeAdmin()">✕ إغلاق</button>
     </div>
@@ -486,6 +536,7 @@ footer{position:relative;z-index:1;margin-top:3.5rem;border-top:2px solid var(--
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
 <script>
@@ -645,27 +696,64 @@ const quizData = {
       {text:'لماذا أخذ جيديون مانتيل السن إلى متحف؟',options:['ليسأل ما إذا كانت الحفرية تعود إلى المتحف','ليثبت أنه خبير في الحفريات','لسماع آراء العلماء حول فكرته','لمقارنة السن بأسنان أخرى في المتحف'],correct:2,skill:'إجراء استنتاجات مباشرة',feedback:'أراد جيديون عرض فكرته على علماء آخرين والاستماع إلى آرائهم.',passage:0,type:'mcq'},
       {text:'عرض أحد العلماء على جيديون مانتيل سنّ إغوانا. لماذا كان رؤية السن مهمًا بالنسبة لجيديون مانتيل؟',options:null,correct:null,skill:'تفسير الأفكار والمعلومات ودمجها',feedback:'إجابة مقبولة: سنّ الإغوانا قدّم دليلًا يدعم نظريته بأن السن الأحفوري قد يعود إلى زاحف عملاق آكل للنبات. أمثلة: "أظهر سنّ الإغوانا أن الحفرية قد تكون لزاحف" — "أثبت السن أنه كان على حق".',passage:0,type:'open'},
       {text:'ماذا استخدم جيديون مانتيل عندما حاول معرفة شكل الإيغوانودون؟',options:['العظام التي جمعها','أفكار علماء آخرين','صور في الكتب','أسنان من زواحف أخرى'],correct:0,skill:'التركيز على المعلومات المذكورة واسترجاعها',feedback:'حاول جيديون من خلال العظام التي جمعها على مرّ السنين أن يتخيل شكل الإيغوانودون.',passage:0,type:'mcq'},
-      {text:'انظر إلى الصورتين للإيغوانودون. ماذا تساعدانك على فهمه؟',options:null,correct:null,skill:'فحص وتقييم المحتوى واللغة والعناصر النصية',feedback:'إجابة كاملة: تُظهر الإجابة أن الصور توضّح التغيّرات في الأفكار العلمية حول شكل الإيغوانودون، أو أن الصور تُظهر آراء أشخاص مختلفين حول شكله. أو: تشير إلى أن الصور توضّح الأخطاء التي ارتكبها جيديون مانتيل.\nإجابة جزئية: تُظهر الإجابة فهمًا عامًا بأن شكل الإيغوانودون يختلف في الصورتين.',passage:0,type:'open'},
-      {text:'أثبتت الاكتشافات اللاحقة أن جيديون مانتيل كان مخطئًا بشأن شكل الإيغوانودون. أكمل الجدول:\n\nما كان يعتقده جيديون — (أ): كان الإيغوانودون يمشي على أربع قوائم.\nما كان يعتقده جيديون — (ب): ___\nما كان يعتقده جيديون — (ج): كان طول الإيغوانودون 100 قدم.\n\nما يعتقده العلماء اليوم — (أ): ___\nما يعتقده العلماء اليوم — (ب): كان للإيغوانودون شوكة على إبهامه.\nما يعتقده العلماء اليوم — (ج): ___',options:null,correct:null,skill:'إجراء استنتاجات مباشرة',feedback:'إجابة مقبولة:\nجيديون — (ب): كان للإيغوانودون قرن على أنفه.\nاليوم — (أ): كان الإيغوانودون (أحيانًا) يمشي على رجليه الخلفيتين.\nاليوم — (ج): كان طول الإيغوانودون 30 قدمًا (9 أمتار).',passage:0,type:'open'},
-      {text:'ما الاكتشاف الذي أظهر أن جيديون مانتيل كان مخطئًا بشأن شكل الإيغوانودون؟',options:['مزيد من الأسنان الأحفورية','رسومات علمية','إيغوانودونات حية','هياكل عظمية كاملة'],correct:3,skill:'إجراء استنتاجات مباشرة',feedback:'العثور على هياكل عظمية كاملة هو ما أثبت أخطاء جيديون في الطول وموضع القرن.',passage:0,type:'mcq'},
-
-      // ── فطيرة العدو — 16 سؤالاً ──
-      {text:'من الذي يروي القصة؟',options:['جيريمي','الأب','ستانلي','توم'],correct:3,skill:'فحص وتقييم المحتوى واللغة والعناصر النصية',feedback:'القصة مروية بضمير المتكلم من وجهة نظر توم، كما يتضح من قول الأب: "سأخبرك بهذا يا توم".',passage:1,type:'mcq'},
-      {text:'في بداية القصة، لماذا اعتقد توم أن جيريمي كان عدوه؟',options:null,correct:null,skill:'إجراء استنتاجات مباشرة',feedback:'إجابة مقبولة: اعتبر توم جيريمي عدوًا لأن جيريمي لم يدعُه إلى حفلة أقامها، أو لأنه دعا أفضل صديق لتوم ستانلي ولم يدعُه هو. أو: كان يخشى أن يحلّ جيريمي محلّه كأفضل صديق لستانلي.',passage:1,type:'open'},
-      {text:'اكتب مكوّنًا واحدًا اعتقد توم أنه سيكون في فطيرة العدو.',options:null,correct:null,skill:'التركيز على المعلومات المذكورة واسترجاعها',feedback:'إجابة مقبولة: ديدان الأرض أو الحجارة.',passage:1,type:'open'},
-      {text:'انظر على الجزء الموجود بجانب صورة قطعة الفطيرة. لماذا اعتقد توم أنه قد يكون صيفًا رائعًا في النهاية؟',options:['كان يحب اللعب في الخارج','كان متحمسًا لخطة أبيه','كوّن صديقًا جديدًا','أراد تذوق فطيرة العدو'],correct:1,skill:'تفسير الأفكار والمعلومات ودمجها',feedback:'كان توم متحمسًا لخطة أبيه بصنع فطيرة العدو للتخلص من جيريمي.',passage:1,type:'mcq'},
-      {text:'كيف شعر توم عندما شمّ فطيرة العدو لأول مرة؟ فسّر سبب شعوره.',options:null,correct:null,skill:'إجراء استنتاجات مباشرة',feedback:'إجابة كاملة: شعر توم بالحيرة والارتباك لأنه كان يعتقد أن رائحة فطيرة العدو يجب أن تكون سيئة، لكن رائحتها كانت لذيذة جدًا. إجابة جزئية: ذكر الشعور فقط (الحيرة/الارتباك) دون تفسير السبب.',passage:1,type:'open'},
-      {text:'ماذا اعتقد توم أنه قد يحدث عندما يأكل عدوه فطيرة العدو؟ اكتب شيئًا واحدًا.',options:null,correct:null,skill:'التركيز على المعلومات المذكورة واسترجاعها',feedback:'إجابة مقبولة: سيتساقط شعره / ستصبح رائحة أنفاسه كريهة / سيختفي أو يرحل / سيحدث له شيء سيئ أو يمرض.',passage:1,type:'open'},
-      {text:'ما الشيئان اللذان أخبر والد توم توم أنه يجب عليه فعلهما لكي تنجح فطيرة العدو؟',options:null,correct:null,skill:'التركيز على المعلومات المذكورة واسترجاعها',feedback:'إجابة كاملة: 1) قضاء يوم كامل مع عدوه. 2) أن يكون لطيفًا معه طوال ذلك اليوم.\nإجابة جزئية: ذكر إجراء واحد فقط.',passage:1,type:'open'},
-      {text:'لماذا ذهب توم إلى منزل جيريمي؟',options:['لدعوة جيريمي إلى العشاء','ليطلب من جيريمي أن يترك ستانلي وشأنه','لدعوة جيريمي للعب','ليطلب من جيريمي أن يكون صديقه'],correct:2,skill:'إجراء استنتاجات مباشرة',feedback:'ذهب توم لدعوة جيريمي للعب تنفيذًا لخطة فطيرة العدو التي تتطلب قضاء يوم معه.',passage:1,type:'mcq'},
-      {text:'ما الذي فاجأ توم في اليوم الذي قضاه مع جيريمي؟',options:null,correct:null,skill:'إجراء استنتاجات مباشرة',feedback:'إجابة مقبولة: كانت لديه تجربة إيجابية مع جيريمي — استمتع بوقته معه، أو أن جيريمي لم يكن سيئًا كما توقّع، أو أنهما تفاهما.',passage:1,type:'open'},
-      {text:'أثناء العشاء، لماذا بدأ توم يفكّر أنه ينبغي له ولوالده نسيان فطيرة العدو؟',options:['لم يكن يريد مشاركة الحلوى مع جيريمي','لم يعتقد أن فطيرة العدو ستنجح','بدأ يُعجب بجيريمي','أراد إبقاء فطيرة العدو سرًا'],correct:2,skill:'إجراء استنتاجات مباشرة',feedback:'بدأ توم يُعجب بجيريمي بعد أن قضى معه اليوم كله ولعبا معًا، فبدأ يعتبره صديقًا لا عدوًا.',passage:1,type:'mcq'},
-      {text:'كيف كان شعور توم عندما ناول والده قطعة من فطيرة العدو لجيريمي؟',options:['مذعورًا','راضيًا','متفاجئًا','مرتبكًا'],correct:0,skill:'إجراء استنتاجات مباشرة',feedback:'شعر توم بالذعر لأنه لم يعد يريد لجيريمي أن يأكل فطيرة العدو بعد أن أصبح صديقه.',passage:1,type:'mcq'},
-      {text:'ما السر الذي أخفاه الأب بشأن فطيرة العدو؟',options:['كانت فطيرة عادية','كان طعمها مقززًا','كانت طعامه المفضل','كانت فطيرة سامة'],correct:0,skill:'تفسير الأفكار والمعلومات ودمجها',feedback:'السر هو أن فطيرة العدو كانت فطيرة عادية لذيذة، والهدف الحقيقي منها كان تكوين الصداقة.',passage:1,type:'mcq'},
+      {text:'انظر إلى الصورتين للإيغوانودون. ماذا تساعدانك على فهمه؟',options:null,correct:null,skill:'فحص وتقييم المحتوى واللغة والعناصر النصية',feedback:'إجابة كاملة: تُظهر الإجابة أن الصور توضّح التغيّر في فهم العلماء لشكل الإيغوانودون عبر الزمن. مثال: الصورة الأولى خاطئة والثانية أقرب للحقيقة بفضل اكتشافات جديدة.',passage:0,type:'open'},
+      {text:'ماذا اكتشف توم عن فطيرة العدو في نهاية القصة؟',options:['كانت تحتوي على مواد سامة','كانت فطيرة سحرية','كان طعمها سيئاً للغاية','كانت فطيرة عادية لذيذة والهدف الحقيقي منها كان تكوين الصداقة'],correct:3,skill:'تفسير الأفكار والمعلومات ودمجها',feedback:'اكتشف توم أن فطيرة العدو كانت فطيرة عادية لذيذة، والهدف الحقيقي منها كان تكوين الصداقة.',passage:1,type:'mcq'},
       {text:'انظر إلى هذه الجملة من نهاية القصة: «بعد الحلوى، دعاني جيريمي لزيارته في منزله في صباح اليوم التالي.» ماذا توحي هذه الجملة عن الصبيين؟',options:['ما زالا عدوين','لا يحبّان اللعب في منزل توم','أرادا تناول المزيد من فطيرة العدو','قد يصبحان صديقين في المستقبل'],correct:3,skill:'فحص وتقييم المحتوى واللغة والعناصر النصية',feedback:'دعوة جيريمي لتوم إلى منزله في اليوم التالي تُشير إلى أن صداقتهما ستستمر وتنمو.',passage:1,type:'mcq'},
       {text:'لماذا صنع والد توم فطيرة العدو حقًا؟ استخدم ما قرأته لتوضيح السبب الحقيقي.',options:null,correct:null,skill:'تفسير الأفكار والمعلومات ودمجها',feedback:'إجابة مقبولة: خطة والد توم كانت أن يصبح توم وجيريمي صديقين. أمثلة: "ليصبحا صديقين وليس عدوين" — "أراد أن يصبحا صديقين" — "ليجعلهما يلعبان معًا ويصبحان صديقين".',passage:1,type:'open'},
       {text:'ما نوع الشخص الذي يمثله والد توم؟ أعطِ مثالًا مما قام به في القصة يوضح ذلك.',options:null,correct:null,skill:'تفسير الأفكار والمعلومات ودمجها',feedback:'إجابة كاملة: صفة شخصية محورية في دوره (مثل: ذكي، مهتم، حكيم، لطيف) مع مثال من أفعاله. مثال: "كان ذكيًا في الطريقة التي وجد بها وسيلة لجعل الصبيين يصبحان صديقين". إجابة جزئية: ذكر صفة فقط دون دليل.',passage:1,type:'open'},
       {text:'ما الدرس الذي قد تتعلمه من هذه القصة؟',options:null,correct:null,skill:'فحص وتقييم المحتوى واللغة والعناصر النصية',feedback:'إجابة مقبولة: الإجابة تُظهر أهمية إعطاء العلاقة فرصة قبل الحكم على الشخص، أو تُشير إلى إمكانية تغيير المشاعر. أمثلة: "لا تحكم على شخص قبل أن تتعرف عليه" — "يمكن أن يصبح عدوك صديقك".',passage:1,type:'open'}
+    ]
+  },
+
+  // ══════════════════════════════════════════════════════════════
+  // محاكي بيرلز المتقدم — بطاقة جديدة تغطي المهام الأربع
+  // ══════════════════════════════════════════════════════════════
+  advancedSim:{
+    title:'محاكي بيرلز المتقدم — جميع المهام القرائية الأربع',
+    sub:'نصان: معلوماتي + أدبي | 16 سؤالاً يغطي المستويات الأربعة كاملةً',
+    passages:[
+      {
+        label:'القطعة الأولى — معلوماتي',
+        title:'رحلة إلى الجبال',
+        body:`<p><strong>الجبال</strong> هي أعلى التضاريس الطبيعية على سطح الأرض، وتتميز بمناخها البارد وطبيعتها الخلابة. يزور الناس الجبال للتمتع بجمالها وممارسة الرياضات المختلفة كالتسلق والمشي.</p>
+<p>في فصل الربيع، توجّه فريق من الطلاب مع معلمهم إلى جبال الهضبة الشمالية في رحلة تعليمية. كانت الرحلة تهدف إلى دراسة الطبيعة والتعرف على الحياة البرية في المناطق الجبلية.</p>
+<p>لاحظ الطلاب أن الأشجار في أسفل الجبل كانت كثيفة وطويلة، بينما كلما صعدوا للأعلى، قلّت الأشجار وصغر حجمها. وعند القمة لم توجد أشجار تقريباً بسبب البرودة الشديدة والرياح القوية.</p>
+<p>أوضح المعلم أن هذا التغيير يُسمى <span class="hw" onclick="shp('plant_gradient')"><strong>التدرج النباتي</strong></span>، وهو ظاهرة طبيعية تحدث في جميع الجبال حول العالم. فكلما ارتفعنا عن مستوى سطح البحر، كلما انخفضت درجة الحرارة وقلّ الأكسجين وتغيرت الأحوال المناخية.</p>
+<p>استطاع الطلاب أيضاً مشاهدة بعض الحيوانات الجبلية كالوعل والأرانب البرية والطيور المهاجرة التي تتوقف عند الجبال في موسم الهجرة. وقد التقط الطلاب الصور وسجّلوا ملاحظاتهم في كراساتهم العلمية.</p>
+<p>في نهاية الرحلة، أجرى الطلاب مقارنة بين طبيعة القمة وأسفل الجبل، وخلصوا إلى أن البيئة الجبلية تتغير بشكل واضح حسب الارتفاع، وأن لكل منطقة كائناتها وظروفها الخاصة.</p>`
+      },
+      {
+        label:'القطعة الثانية — أدبي',
+        title:'مغامرة سالم في الغابة',
+        body:`<p style="text-align:center;font-style:italic;color:var(--muted)">قصة للأطفال — الصف الرابع</p>
+<p>كان <strong>سالم</strong> طفلاً يحبّ الاستكشاف. وفي يوم إجازة، قرر أن يدخل الغابة الصغيرة القريبة من منزله وحده للمرة الأولى. أخبر أمه وأخذ معه زجاجة ماء وتفاحة وبوصلة صغيرة أهداها له جدّه.</p>
+<p>دخل سالم الغابة وهو متحمس، لكنه سرعان ما أدرك أن الأشجار الكثيفة تجعل كل المسالك تبدو متشابهة. بعد ساعة من المشي، أدرك سالم أنه لا يعرف طريق العودة. شعر بالقلق، وبدأت قدماه ترتجفان.</p>
+<p>جلس سالم عند جذع شجرة قديمة وأخذ نفساً عميقاً. تذكّر ما علّمه جدّه: "إذا ضللت طريقك يا سالم، لا تتحرك كثيراً. استخدم عقلك قبل قدميك." أخرج <span class="hw" onclick="shp('compass')">البوصلة</span> ونظر إليها. كان يعلم أن المنزل يقع في الجهة الغربية.</p>
+<p>سار سالم ببطء نحو الغرب، يراقب البوصلة كل بضع خطوات. بعد وقت ليس بطويل، سمع صوت الشارع، ثم أبصر سياج منزله المألوف. ركض نحو الباب وأمّه تنتظره على العتبة.</p>
+<p>قالت له أمّه وهي تحضنه: "أين كنت يا سالم؟ لقد قلقت عليك كثيراً!" ابتسم سالم وقال: "ضللت يا أمي، لكن جدي علّمني كيف أجد طريقي." نظرت أمّه إلى البوصلة في يده وقالت بفخر: "إذن جدّك أنقذك اليوم."</p>
+<p>تلك الليلة، كتب سالم في دفتره: "أفضل مغامرة تعلّمني أن أفكر."</p>`
+      }
+    ],
+    questions:[
+      // ── القطعة الأولى: رحلة إلى الجبال — 8 أسئلة تغطي المهام الأربع ──
+      {readingTask:'تحديد المعلومات الواضحة المصرح بها في النص واسترجاعها',text:'ما هدف الرحلة التي قام بها الطلاب إلى الجبال؟',options:['ممارسة رياضة التسلق','دراسة الطبيعة والتعرف على الحياة البرية','التصوير الفوتوغرافي فقط','قضاء العطلة مع الأهل'],correct:1,skill:'استرجاع المعلومات',feedback:'ذكر النص أن هدف الرحلة كان دراسة الطبيعة والتعرف على الحياة البرية في المناطق الجبلية.',passage:0,type:'mcq'},
+      {readingTask:'البحث عن تفاصيل محددة أو تعريفات واردة في النص',text:'ما اسم الظاهرة التي شرحها المعلم للطلاب؟',options:['التغير المناخي','التدرج النباتي','الهجرة الموسمية','التقلبات الجوية'],correct:1,skill:'استرجاع التفاصيل',feedback:'وردت في النص عبارة "التدرج النباتي" وهي الظاهرة التي شرحها المعلم.',passage:0,type:'mcq'},
+      {readingTask:'استنتاج أن حدثًا تسبب في حدث آخر',text:'لماذا قلّت الأشجار وصغر حجمها عند الصعود نحو القمة؟',options:['لأن الطلاب قطعوا بعضها','بسبب البرودة الشديدة والرياح القوية وانخفاض الأكسجين','بسبب قلة المطر في الربيع','لأن الحيوانات تأكل الأشجار'],correct:1,skill:'الاستدلال السببي',feedback:'أوضح النص أنه كلما ارتفعنا كلما انخفضت درجة الحرارة وقلّ الأكسجين، وهذا يفسر قلة الأشجار وصغر حجمها.',passage:0,type:'mcq'},
+      {readingTask:'تحديد الفكرة العامة غير المصرح بها مباشرة في النص',text:'ما الاستنتاج الذي توصل إليه الطلاب في نهاية الرحلة؟',options:['أن الجبال خطرة ولا ينبغي زيارتها','أن البيئة الجبلية تتغير حسب الارتفاع ولكل منطقة كائناتها الخاصة','أن الحيوانات تعيش فقط في أسفل الجبل','أن جميع الجبال تتشابه في طبيعتها'],correct:1,skill:'استنتاج الفكرة العامة',feedback:'خلص الطلاب إلى أن البيئة الجبلية تتغير بشكل واضح حسب الارتفاع، وأن لكل منطقة كائناتها وظروفها الخاصة.',passage:0,type:'mcq'},
+      {readingTask:'مقارنة ومقابلة المعلومات الواردة في النص',text:'كيف تختلف طبيعة أسفل الجبل عن طبيعة القمة؟',options:['لا يوجد فرق بينهما','أسفل الجبل بارد والقمة دافئة','أسفل الجبل كثيف بالأشجار والقمة شبه خالية منها','القمة أكثر خضرة من الأسفل'],correct:2,skill:'دمج ومقارنة المعلومات',feedback:'أظهر النص أن الأشجار كانت كثيفة وطويلة في أسفل الجبل، بينما عند القمة لم توجد أشجار تقريباً.',passage:0,type:'mcq'},
+      {readingTask:'تفسير تطبيقات العالم الحقيقي للمعلومات الواردة في النص',text:'كيف يمكن الاستفادة من معرفة ظاهرة التدرج النباتي في الحياة الواقعية؟',options:['تساعد المزارعين على اختيار المحاصيل المناسبة لكل ارتفاع','لا فائدة منها في الحياة العملية','تُستخدم فقط في الدراسات الأكاديمية','تساعد على تحديد أماكن وجود الأفيال'],correct:0,skill:'الربط بالعالم الحقيقي',feedback:'معرفة التدرج النباتي تساعد المزارعين وعلماء البيئة على اختيار المحاصيل والنباتات المناسبة لكل ارتفاع وتضاريس.',passage:0,type:'mcq'},
+      {readingTask:'إدراك سمات النص والرسالة العامة التي يحملها',text:'ما الرسالة العلمية الأساسية التي يريد النص إيصالها للقارئ؟',options:['أن الجبال جميلة وينبغي السياحة فيها','أن البيئة الطبيعية متنوعة وتتأثر بعوامل متعددة كالارتفاع والمناخ','أن الطلاب يجب أن يسافروا كثيراً','أن الرحلات المدرسية مضيعة للوقت'],correct:1,skill:'تفسير الرسالة العامة',feedback:'النص يُبرز تنوع البيئة الطبيعية وتأثير الارتفاع على الغطاء النباتي والحياة البرية، مما يعكس ثراء الطبيعة وتعقيدها.',passage:0,type:'mcq'},
+      {readingTask:'تقييم الوسائط التوضيحية في النص',text:'لو أُضيف رسم بياني يوضح التغير في عدد الأشجار مع الارتفاع، كيف سيساعد القارئ؟',options:['لن يُضيف أي فائدة للنص','سيُصعّب الفهم ويربك القارئ','سيُوضح الفكرة بصرياً ويجعلها أسهل استيعاباً','سيجعل النص أطول وأصعب'],correct:2,skill:'تقييم عناصر النص',feedback:'الرسوم البيانية تُترجم المعلومات إلى صورة بصرية تُسهل الفهم والمقارنة، وهو ما يُعزز مضمون النص العلمي.',passage:0,type:'mcq'},
+
+      // ── القطعة الثانية: مغامرة سالم في الغابة — 8 أسئلة تغطي المهام الأربع ──
+      {readingTask:'تحديد المعلومات الواضحة المصرح بها في النص واسترجاعها',text:'ماذا أخذ سالم معه في رحلته إلى الغابة؟',options:['كتاباً وقلماً','زجاجة ماء وتفاحة وبوصلة','خيمة وحقيبة نوم','هاتفاً ومصباحاً'],correct:1,skill:'استرجاع المعلومات',feedback:'ذكر النص أن سالم أخذ معه زجاجة ماء وتفاحة وبوصلة صغيرة أهداها له جدّه.',passage:1,type:'mcq'},
+      {readingTask:'استنتاج أن حدثًا تسبب في حدث آخر',text:'لماذا شعر سالم بالقلق في الغابة؟',options:['لأنه أضاع بوصلته','لأنه لم يأكل شيئاً','لأنه أدرك أنه لا يعرف طريق العودة','لأن الجو كان بارداً جداً'],correct:2,skill:'الاستدلال السببي',feedback:'أدرك سالم أن الأشجار الكثيفة جعلت المسالك تبدو متشابهة ولا يعرف طريق العودة، فشعر بالقلق.',passage:1,type:'mcq'},
+      {readingTask:'تحليل مشاعر الشخصيات من خلال أفعالها وكلماتها',text:'ماذا يدل جلوس سالم عند جذع شجرة قديمة وأخذه نفساً عميقاً؟',options:['أنه أراد النوم','أنه حاول التهدئة والتفكير بهدوء','أنه يائس ولا يريد المتابعة','أنه كان يلعب'],correct:1,skill:'تحليل مشاعر الشخصيات',feedback:'جلوسه وأخذ نفس عميق يدل على أنه أراد الهدوء والتفكير بعقل، وهو ما أوصى به جدّه.',passage:1,type:'mcq'},
+      {readingTask:'تحديد الفكرة العامة غير المصرح بها مباشرة في النص',text:'ما الفكرة التي يمكن استنتاجها من تصرف سالم عند ضياعه؟',options:['الهروب من المشكلة أفضل طريقة','التفكير الهادئ واستخدام المعرفة يساعدان على حل المشكلات','يجب ألا يدخل الأطفال الغابات أبداً','الحظ هو الذي أنقذ سالم'],correct:1,skill:'استنتاج الفكرة العامة',feedback:'تصرف سالم يُثبت أن التفكير الهادئ واستخدام ما تعلمته يُمكّنانك من حل المشكلات حتى في الأوقات الصعبة.',passage:1,type:'mcq'},
+      {readingTask:'مقارنة ومقابلة المعلومات الواردة في النص',text:'كيف اختلف شعور سالم في بداية القصة عن شعوره عند العودة إلى المنزل؟',options:['كان حزيناً في البداية وفرحاً في النهاية','كان متحمساً في البداية وخائفاً في النهاية','كان متحمساً في البداية ثم قلقاً ثم سعيداً عند العودة','لم يتغير شعوره طوال القصة'],correct:2,skill:'دمج ومقارنة المعلومات',feedback:'بدأ سالم متحمساً، ثم شعر بالقلق عند الضياع، وانتهى سعيداً ومفتخراً عند عودته بسلام.',passage:1,type:'mcq'},
+      {readingTask:'إدراك سمات النص والرسالة العامة التي يحملها',text:'ما الرسالة الأبرز التي تقدمها قصة سالم؟',options:['الجبال والغابات أماكن خطرة','حكمة الأجداد ومعرفتهم يمكن أن تُنقذ حياتنا','يجب على الأطفال دائماً البقاء في المنزل','الأمهات تقلق دائماً بلا سبب'],correct:1,skill:'تفسير الرسالة العامة',feedback:'القصة تبرز كيف أن نصيحة الجد (استخدم عقلك قبل قدميك) أنقذت سالم، مما يُؤكد قيمة الحكمة والمعرفة المتوارثة.',passage:1,type:'mcq'},
+      {readingTask:'تقييم الأسلوب والتنظيم في النص',text:'لماذا اختار الكاتب أن تنتهي القصة بجملة سالم في دفتره؟',options:['لأن الكاتب لم يجد ما يكتبه','لإظهار أن سالم تعلّم درساً مهماً يستحق التسجيل','لأن الدفتر جزء من أدوات سالم','لأن الأمهات لا تُصدّق قصص أطفالهن'],correct:1,skill:'تقييم الأسلوب',feedback:'الجملة الأخيرة تُعبّر عن خلاصة تجربة سالم وما تعلّمه، وهي طريقة فنية تمنح القصة خاتمة مؤثرة ومعبّرة.',passage:1,type:'mcq'},
+      {readingTask:'التمييز بين الحقائق والآراء',text:'أيٌّ من التالي يُعدّ رأياً شخصياً وليس حقيقة مؤكدة في القصة؟',options:['سالم أخذ بوصلة في رحلته','قالت الأم إنها قلقت على سالم','جملة "أفضل مغامرة تعلّمني أن أفكر" التي كتبها سالم','دخل سالم الغابة وحده'],correct:2,skill:'التمييز بين الحقائق والآراء',feedback:'جملة "أفضل مغامرة تعلّمني أن أفكر" هي رأي سالم الشخصي وتقييمه لتجربته، وليست حقيقة موضوعية.',passage:1,type:'mcq'}
     ]
   }
 };
@@ -1156,8 +1244,101 @@ function showFinalResults(){
     const p=Math.round(data.correct/data.total*100),color=colors[ci++%colors.length];
     return'<div class="skill-bar-row"><div class="skill-bar-label">'+skill+'</div><div class="skill-bar-track"><div class="skill-bar-fill" style="width:'+p+'%;background:'+color+'"></div></div><div class="skill-pct">'+p+'%</div></div>';
   }).join('');
+
+  // ══ التحليل المتقدم الفردي للطالب ══
+  renderAdvancedStudentAnalysis(pct, totalC, total, wrong, skillsMap, mcqC, mcqT, openC, openT);
   window.scrollTo({top:0,behavior:'smooth'});
 }
+
+// ═══════════════════════════════════════════════════════════
+// دالة التحليل المتقدم الفردي — جديدة
+// ═══════════════════════════════════════════════════════════
+function renderAdvancedStudentAnalysis(pct, correct, total, wrong, skillsMap, mcqC, mcqT, openC, openT) {
+  const el = document.getElementById('advanced-student-analysis');
+  if(!el) return;
+
+  // تحليل نقاط القوة والضعف
+  const strengths = [], improvements = [];
+  Object.entries(skillsMap).forEach(([skill, data]) => {
+    const p = Math.round(data.correct / data.total * 100);
+    if(p >= 70) strengths.push({skill, p});
+    else improvements.push({skill, p});
+  });
+
+  // تحليل المهام القرائية
+  const taskMap = {};
+  const _isSim = !!(currentQuiz.questions[0] && currentQuiz.questions[0].type !== undefined);
+  currentQuiz.questions.forEach((q, qi) => {
+    const task = q.readingTask || q.skill || 'مهمة عامة';
+    if(!taskMap[task]) taskMap[task] = {total:0, correct:0};
+    taskMap[task].total++;
+    const _qt = _isSim ? q.type : 'mcq';
+    if(_qt === 'mcq' && answers[qi] === q.correct) taskMap[task].correct++;
+    else if(_qt === 'open' && openScores[qi] && openScores[qi].score === 1) taskMap[task].correct++;
+  });
+
+  // توصية مخصصة بناءً على أداء الطالب
+  let recommendation = '';
+  if(pct >= 80) {
+    recommendation = `<strong>🎯 توصية:</strong> أداؤك ممتاز! ننصحك بالتدرب على مستوى أعلى أو المحاكاة الرسمية لتعزيز تفوقك. ركّز على ${improvements.length > 0 ? 'مهارة '+improvements[0].skill : 'الأسئلة المفتوحة'} لتحقيق الكمال.`;
+  } else if(pct >= 60) {
+    recommendation = `<strong>📈 توصية:</strong> أنت في المسار الصحيح! راجع الدروس المتعلقة بـ${improvements.map(x=>'<em>'+x.skill+'</em>').join('، ')} وأعد الاختبار لترفع نسبتك فوق 80%.`;
+  } else {
+    recommendation = `<strong>📚 توصية:</strong> ابدأ بمراجعة الدروس التعليمية في قسم "الدروس"، ثم جرّب المستوى المبتدئ مجدداً. المهارات التي تحتاج تركيزاً: ${improvements.slice(0,3).map(x=>'<em>'+x.skill+'</em>').join('، ')}.`;
+  }
+
+  // تحليل المهام القرائية
+  let tasksHtml = '';
+  Object.entries(taskMap).forEach(([task, data]) => {
+    const p = Math.round(data.correct / data.total * 100);
+    const color = p >= 70 ? 'var(--success)' : p >= 50 ? 'var(--gold)' : 'var(--error)';
+    const icon = p >= 70 ? '✅' : p >= 50 ? '⚠️' : '❌';
+    tasksHtml += `<div style="display:flex;align-items:center;gap:10px;background:var(--bg2);border-radius:9px;padding:8px 12px;margin-bottom:6px;font-size:0.86rem">
+      <span style="font-size:1rem">${icon}</span>
+      <div style="flex:1"><div style="font-weight:700;color:var(--ink2)">${task}</div><div style="font-size:0.78rem;color:var(--muted)">الصحيح: ${data.correct}/${data.total}</div></div>
+      <div style="font-weight:800;color:${color};font-size:1rem">${p}%</div>
+    </div>`;
+  });
+
+  el.innerHTML = `
+  <div class="advanced-analysis-wrap">
+    <h3>🔬 التحليل المتقدم لأداء الطالب</h3>
+    <div class="analysis-cards-row">
+      <div class="analysis-mini-card" style="border-color:var(--success);background:rgba(26,107,60,0.06)">
+        <div class="amc-icon">✅</div>
+        <div class="amc-val" style="color:var(--success)">${correct}</div>
+        <div class="amc-lbl">إجابة صحيحة</div>
+      </div>
+      <div class="analysis-mini-card" style="border-color:var(--error);background:rgba(200,70,10,0.06)">
+        <div class="amc-icon">❌</div>
+        <div class="amc-val" style="color:var(--error)">${wrong}</div>
+        <div class="amc-lbl">إجابة خاطئة</div>
+      </div>
+      <div class="analysis-mini-card" style="border-color:var(--accent3);background:rgba(26,74,138,0.06)">
+        <div class="amc-icon">📊</div>
+        <div class="amc-val" style="color:var(--accent3)">${pct}%</div>
+        <div class="amc-lbl">نسبة الإتقان</div>
+      </div>
+      <div class="analysis-mini-card" style="border-color:var(--gold);background:rgba(184,134,11,0.06)">
+        <div class="amc-icon">🎯</div>
+        <div class="amc-val" style="color:var(--gold)">${currentQuiz.title.split('—')[0].trim()}</div>
+        <div class="amc-lbl">مستوى الاختبار</div>
+      </div>
+    </div>
+
+    ${strengths.length > 0 ? `<div style="margin:1rem 0"><div style="font-weight:700;color:var(--ink);font-size:0.9rem;margin-bottom:6px">💪 نقاط القوة:</div><div>${strengths.map(s=>'<span class="strength-tag">✓ '+s.skill+' ('+s.p+'%)</span>').join('')}</div></div>` : ''}
+    ${improvements.length > 0 ? `<div style="margin:1rem 0"><div style="font-weight:700;color:var(--ink);font-size:0.9rem;margin-bottom:6px">📈 جوانب تحتاج تحسيناً:</div><div>${improvements.map(s=>'<span class="improve-tag">⚠ '+s.skill+' ('+s.p+'%)</span>').join('')}</div></div>` : ''}
+
+    <div style="margin-top:1rem">
+      <div style="font-weight:700;color:var(--ink);font-size:0.9rem;margin-bottom:8px">📌 تحليل المهام القرائية:</div>
+      ${tasksHtml}
+    </div>
+
+    <div class="recommendation-box">${recommendation}</div>
+  </div>`;
+}
+
+
 
 function printCurrentQuiz() {
   if(!currentQuiz) return;
@@ -1398,15 +1579,162 @@ async function showStudentDetail(id){
 }
 async function deleteStudent(id){if(!confirm('هل أنت متأكد من حذف هذا السجل؟'))return;try{await dbFirestore.collection('results').doc(id).delete();refreshAdminList();showToast('تم حذف السجل','success')}catch(e){console.error(e)}}
 async function clearAllData(){if(!confirm('⚠️ سيتم حذف جميع نتائج الطلاب نهائياً! هل أنت متأكد؟'))return;if(!confirm('تأكيد أخير: حذف كل شيء؟'))return;try{const snapshot=await dbFirestore.collection('results').get();const batch=dbFirestore.batch();snapshot.docs.forEach(doc=>batch.delete(doc.ref));await batch.commit();refreshAdminList();showToast('تم مسح جميع السجلات','success')}catch(e){console.error(e)}}
-async function exportStudentData(){
-  const db=await loadDB();if(db.length===0){showToast('لا توجد بيانات للتصدير','error');return}
-  let csv='\ufeffاسم الطالب,الفصل,المستوى,الإجابات الصحيحة,المجموع,النسبة %,التاريخ\n';
-  db.forEach(r=>{csv+='"'+r.student+'","'+r.class+'","'+r.levelTitle+'",'+r.mcqCorrect+','+r.mcqTotal+','+r.percentage+',"'+new Date(r.endTime).toLocaleString('ar-EG')+'"\n'});
-  const blob=new Blob([csv],{type:'text/csv;charset=utf-8'});
-  const url=URL.createObjectURL(blob);const a=document.createElement('a');
-  a.href=url;a.download='pirls_students_'+Date.now()+'.csv';document.body.appendChild(a);a.click();document.body.removeChild(a);
-  showToast('تم تصدير الملف بنجاح','success');
+// دالة التصدير القديمة — محتفظ بها للتوافق (تستدعي الجديدة)
+async function exportStudentData(){ await exportToExcel(); }
+
+// ═══════════════════════════════════════════════════════════
+// تصدير Excel متعدد الأوراق — جديد ومطوّر
+// ═══════════════════════════════════════════════════════════
+async function exportToExcel(){
+  if(typeof XLSX === 'undefined'){showToast('مكتبة Excel لم تُحمَّل بعد، حاول مجدداً','error');return;}
+  const db = await loadDB();
+  if(db.length === 0){showToast('لا توجد بيانات للتصدير','error');return;}
+
+  showToast('⏳ جارٍ إنشاء ملف Excel...', '');
+
+  const wb = XLSX.utils.book_new();
+
+  // ── ورقة 1: تفاصيل الإجابات (كل سؤال في صف) ──
+  const detailRows = [['اسم الطالب','الفصل','مستوى الاختبار','رقم السؤال','نص السؤال','المهارة','المهمة القرائية','نوع السؤال','قطعة النص','إجابة الطالب','الإجابة الصحيحة','حالة الإجابة','تغذية راجعة الذكاء الاصطناعي','الإجابة النموذجية','الدرجة الكلية %','التاريخ']];
+  db.forEach(r => {
+    const totalPct = r.percentage || 0;
+    const dateStr = new Date(r.endTime).toLocaleDateString('ar-EG');
+    if(r.answers && r.answers.length > 0){
+      r.answers.forEach(a => {
+        detailRows.push([
+          r.student, r.class, r.levelTitle,
+          a.index, a.questionText,
+          a.skill || '—', a.readingTask || a.skill || '—',
+          a.type === 'open' ? 'مفتوح' : 'اختيار متعدد',
+          a.passage || '—',
+          a.studentAnswer || '—',
+          a.correctText || '—',
+          a.isCorrect === true ? '✓ صحيح' : a.isCorrect === false ? '✗ خطأ' : '⏳ بانتظار',
+          a.aiFeedback || '—',
+          a.modelAnswer || '—',
+          totalPct + '%', dateStr
+        ]);
+      });
+    } else {
+      detailRows.push([r.student, r.class, r.levelTitle, '—', '—', '—', '—', '—', '—', '—', '—', '—', '—', '—', totalPct+'%', dateStr]);
+    }
+  });
+  const ws1 = XLSX.utils.aoa_to_sheet(detailRows);
+  ws1['!dir'] = 'rtl';
+  ws1['!cols'] = [{wch:18},{wch:10},{wch:22},{wch:8},{wch:40},{wch:25},{wch:35},{wch:14},{wch:18},{wch:30},{wch:20},{wch:12},{wch:30},{wch:30},{wch:10},{wch:14}];
+  XLSX.utils.book_append_sheet(wb, ws1, 'تفاصيل الإجابات');
+
+  // ── ورقة 2: تحليل الطلاب (ملخص لكل طالب) ──
+  const studentRows = [['اسم الطالب','الفصل','مستوى الاختبار','إجابات صحيحة','مجموع أسئلة MCQ','أسئلة مفتوحة صحيحة','أسئلة مفتوحة كلي','النسبة الكلية %','تصنيف الأداء','التوصية','التاريخ']];
+  db.forEach(r => {
+    const pct = r.percentage || 0;
+    const classification = pct >= 80 ? 'متقدم' : pct >= 60 ? 'متوسط' : 'يحتاج دعم';
+    const rec = pct >= 80 ? 'ممتاز — جرّب مستوى أعلى' : pct >= 60 ? 'جيد — تدرّب على نقاط الضعف' : 'راجع الدروس وأعد الاختبار';
+    studentRows.push([
+      r.student, r.class, r.levelTitle,
+      r.mcqCorrect, r.mcqTotal,
+      r.openCorrect || 0, r.openCount || 0,
+      pct + '%', classification, rec,
+      new Date(r.endTime).toLocaleDateString('ar-EG')
+    ]);
+  });
+  const ws2 = XLSX.utils.aoa_to_sheet(studentRows);
+  ws2['!dir'] = 'rtl';
+  ws2['!cols'] = [{wch:18},{wch:10},{wch:25},{wch:14},{wch:16},{wch:18},{wch:16},{wch:12},{wch:14},{wch:30},{wch:14}];
+  XLSX.utils.book_append_sheet(wb, ws2, 'تحليل الطلاب');
+
+  // ── ورقة 3: التحليل الجماعي ──
+  const skillStats = {};
+  const taskStats = {};
+  let totalStudents = db.length;
+  let sumPct = 0, advanced = 0, medium = 0, needs = 0;
+  const questionErrors = {};
+
+  db.forEach(r => {
+    sumPct += r.percentage || 0;
+    if(r.percentage >= 80) advanced++;
+    else if(r.percentage >= 60) medium++;
+    else needs++;
+
+    if(r.answers) r.answers.forEach(a => {
+      const skill = a.skill || 'مهارة عامة';
+      const task = a.readingTask || a.skill || 'مهمة قراءة عامة';
+      if(!skillStats[skill]) skillStats[skill] = {total:0,correct:0};
+      skillStats[skill].total++;
+      if(a.isCorrect) skillStats[skill].correct++;
+      if(!taskStats[task]) taskStats[task] = {total:0,correct:0};
+      taskStats[task].total++;
+      if(a.isCorrect) taskStats[task].correct++;
+      if(!a.isCorrect && a.questionText){
+        const key = a.questionText.substring(0,50);
+        if(!questionErrors[key]) questionErrors[key] = {count:0, full: a.questionText};
+        questionErrors[key].count++;
+      }
+    });
+  });
+
+  const groupRows = [];
+  groupRows.push(['📊 التحليل الجماعي — منصة القارئ الذكي — بيرلز 2026']);
+  groupRows.push(['إجمالي الطلاب', totalStudents]);
+  groupRows.push(['متوسط الأداء الكلي', Math.round(sumPct/totalStudents) + '%']);
+  groupRows.push(['طلاب متقدمون (≥80%)', advanced]);
+  groupRows.push(['طلاب متوسطون (60-79%)', medium]);
+  groupRows.push(['طلاب يحتاجون دعماً (<60%)', needs]);
+  groupRows.push([]);
+  groupRows.push(['تحليل المهارات']);
+  groupRows.push(['المهارة', 'إجمالي الإجابات', 'صحيح', 'خطأ', 'نسبة الإتقان %', 'التوصية']);
+  Object.entries(skillStats).sort((a,b) => (b[1].correct/b[1].total) - (a[1].correct/a[1].total)).forEach(([skill, data]) => {
+    const p = Math.round(data.correct/data.total*100);
+    const rec = p >= 70 ? 'نقطة قوة ✓' : p >= 50 ? 'تحتاج تثبيت ⚠' : 'تحتاج علاجاً مركزاً ❌';
+    groupRows.push([skill, data.total, data.correct, data.total-data.correct, p+'%', rec]);
+  });
+  groupRows.push([]);
+  groupRows.push(['تحليل المهام القرائية']);
+  groupRows.push(['المهمة القرائية', 'إجمالي الإجابات', 'صحيح', 'خطأ', 'نسبة الإتقان %']);
+  Object.entries(taskStats).sort((a,b) => (b[1].correct/b[1].total) - (a[1].correct/a[1].total)).forEach(([task, data]) => {
+    const p = Math.round(data.correct/data.total*100);
+    groupRows.push([task, data.total, data.correct, data.total-data.correct, p+'%']);
+  });
+  groupRows.push([]);
+  groupRows.push(['أكثر الأسئلة التي أُخطئ فيها']);
+  groupRows.push(['نص السؤال (مختصر)', 'عدد الأخطاء']);
+  Object.entries(questionErrors).sort((a,b) => b[1].count - a[1].count).slice(0,10).forEach(([key, val]) => {
+    groupRows.push([val.full, val.count]);
+  });
+
+  const ws3 = XLSX.utils.aoa_to_sheet(groupRows);
+  ws3['!dir'] = 'rtl';
+  ws3['!cols'] = [{wch:40},{wch:16},{wch:12},{wch:12},{wch:16},{wch:22}];
+  XLSX.utils.book_append_sheet(wb, ws3, 'التحليل الجماعي');
+
+  // ── ورقة 4: التغذية الراجعة ──
+  const fbRows = [['اسم الطالب','الفصل','المستوى','رقم السؤال','نص السؤال','إجابة الطالب','حالة الإجابة','تغذية راجعة AI','التوصية']];
+  db.forEach(r => {
+    if(r.answers) r.answers.forEach(a => {
+      if(a.isCorrect === false || a.aiFeedback){
+        const pct = r.percentage || 0;
+        const rec = pct >= 80 ? 'تدرّب على مستوى أصعب' : pct >= 60 ? 'راجع هذه المهارة' : 'احتاج دعم فردي';
+        fbRows.push([
+          r.student, r.class, r.levelTitle,
+          a.index, a.questionText,
+          a.studentAnswer || '—',
+          a.isCorrect === true ? '✓ صحيح' : a.isCorrect === false ? '✗ خطأ' : '⏳',
+          a.aiFeedback || a.modelAnswer || '—',
+          rec
+        ]);
+      }
+    });
+  });
+  const ws4 = XLSX.utils.aoa_to_sheet(fbRows);
+  ws4['!dir'] = 'rtl';
+  ws4['!cols'] = [{wch:18},{wch:10},{wch:22},{wch:8},{wch:35},{wch:25},{wch:12},{wch:35},{wch:22}];
+  XLSX.utils.book_append_sheet(wb, ws4, 'التغذية الراجعة');
+
+  XLSX.writeFile(wb, 'pirls_results_' + new Date().toLocaleDateString('en-GB').replace(/\//g,'-') + '.xlsx');
+  showToast('✅ تم تصدير ملف Excel بنجاح (4 أوراق)', 'success');
 }
+
+
 
 async function sendGlobalNotification() {
   const msg = document.getElementById('adminNotifInput').value.trim();
@@ -1698,6 +2026,43 @@ async function sendChatMessage(){
     msgsDiv.scrollTop = msgsDiv.scrollHeight;
   }
 }
+
+// ══ بيانات الروابط التشعبية ══
+const HD={
+  plant_gradient:{
+    title:'🌿 التدرج النباتي',
+    sub:'ظاهرة طبيعية في الجبال',
+    body:'<p><strong>التدرج النباتي</strong> هو تغيّر أنواع النباتات وأحجامها تبعاً للارتفاع عن مستوى سطح البحر.</p><div class="fbox"><strong>📌 كيف يحدث؟</strong><ul><li>كلما ارتفعنا: تنخفض درجة الحرارة</li><li>كلما ارتفعنا: يقلّ الأكسجين</li><li>كلما ارتفعنا: تشتد الرياح وتقل الأمطار</li><li>النتيجة: تتغيّر النباتات من كثيفة وطويلة عند الأسفل إلى شحيحة وقصيرة عند القمة</li></ul></div><p>💡 <strong>تذكّر:</strong> أسفل الجبل ← أشجار كثيفة | وسطه ← أشجار أصغر | قمته ← لا أشجار تقريباً</p>'
+  },
+  compass:{
+    title:'🧭 البوصلة',
+    sub:'أداة تحديد الاتجاهات',
+    body:'<p><strong>البوصلة</strong> أداة تُستخدم لتحديد الاتجاهات الأصلية الأربعة: الشمال والجنوب والشرق والغرب.</p><div class="fbox"><strong>📌 كيف تعمل البوصلة؟</strong><ul><li>تحتوي على مغناطيس متحرك يشير دائماً نحو الشمال المغناطيسي</li><li>اخترعها الصينيون منذ أكثر من ألف عام</li><li>استخدمها البحارة والمستكشفون قبل اختراع GPS</li><li>لا تحتاج بطارية ولا إنترنت — تعمل دائماً!</li></ul></div><p>💡 <strong>تذكّر:</strong> سالم استخدم البوصلة ليعرف أن منزله في الغرب — فسار نحوه حتى وجده!</p>'
+  },
+  nile:{
+    title:'🏺 نهر النيل',
+    sub:'أطول أنهار العالم — حقيقة جغرافية',
+    body:'<p>نهر النيل هو <strong>أطول نهر في العالم</strong> بطول يبلغ نحو <strong>6,650 كيلومتر</strong>.</p><div class="fbox"><strong>📌 حقائق مهمة:</strong><ul><li>يمرّ بـ 11 دولة أفريقية</li><li>منبعه: بحيرة فيكتوريا في أوغندا</li><li>يصبّ في البحر المتوسط</li><li>أسهم في بناء الحضارة المصرية القديمة</li><li>يختلف عن نهر الأمازون الذي هو الأكبر من حيث <em>كمية المياه</em></li></ul></div><p>💡 <strong>تذكّر للاختبار:</strong> النيل = الأطول | الأمازون = الأكبر تصريفاً للمياه</p>'
+  },
+  chlorophyll:{
+    title:'🟢 الكلوروفيل',
+    sub:'الصبغة الخضراء في النباتات',
+    body:'<p>الكلوروفيل هو <strong>الصبغة الخضراء</strong> الموجودة في خلايا النبات، وهو المسؤول عن لون الأوراق الأخضر.</p><div class="fbox"><strong>📌 ما يفعله الكلوروفيل:</strong><ul><li>يمتصّ ضوء الشمس ويحوّله لطاقة (البناء الضوئي)</li><li>يُنتج الأكسجين الذي نتنفسه</li><li>يعطي الأوراق لونها الأخضر</li><li>في الخريف: يتوقف عن النشاط فتظهر الألوان الأخرى المختبئة (الأصفر والأحمر والبرتقالي)</li></ul></div><p>💡 <strong>تذكّر للاختبار:</strong> الكلوروفيل يختفي في الخريف ← تظهر ألوان الأوراق الجميلة الأخرى</p>'
+  }
+};
+
+function shp(k){
+  const d=HD[k];
+  if(!d)return;
+  document.getElementById('htitle').textContent=d.title;
+  document.getElementById('hsub').textContent=d.sub;
+  document.getElementById('hbody').innerHTML=d.body;
+  document.getElementById('hpop').classList.add('on');
+}
+function chp(){
+  document.getElementById('hpop').classList.remove('on');
+}
+
 </script>
 
 <div class="ai-chat-widget">
@@ -1725,5 +2090,14 @@ async function sendChatMessage(){
   </button>
 </div>
 
+
+<div id="hpop" onclick="if(event.target===this)chp()">
+  <div id="hbox">
+    <button id="hclose" onclick="chp()">✕ إغلاق</button>
+    <div id="htitle"></div>
+    <div id="hsub"></div>
+    <div id="hbody"></div>
+  </div>
+</div>
 </body>
 </html>
